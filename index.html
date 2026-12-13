@@ -9,6 +9,14 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="Experience">
 <title>Experience Calculator</title>
+<link rel="apple-touch-icon" sizes="512x512" href="data:image/png;base64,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">
+<script>
+(function(){
+  const iconUri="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";
+  const m=JSON.stringify({name:"Experience Calculator",short_name:"Experience",start_url:"./",display:"standalone",background_color:"#0b0d10",theme_color:"#0a84ff",orientation:"portrait",icons:[{src:"data:image/png;base64,"+iconUri,sizes:"512x512",type:"image/png"},{src:"data:image/png;base64,"+iconUri,sizes:"192x192",type:"image/png",purpose:"any maskable"}]});
+  const l=document.createElement('link');l.rel='manifest';l.href=URL.createObjectURL(new Blob([m],{type:'application/json'}));document.head.appendChild(l);
+})();
+</script>
 <style>
 :root{--bg:#f5f6f8;--surface:#ffffff;--field:#f0f2f6;--line:#e5e7eb;--text:#111827;--muted:#4b5563;--accent:#2563eb;--up:#059669;--down:#dc2626;color-scheme:light}
 @media (prefers-color-scheme: dark){html:not([data-theme="light"]){--bg:#0b0d10;--surface:#15181d;--field:#1d2128;--line:#242932;--text:#eef0f3;--muted:#a3acbb;--accent:#5b9dff;--up:#34d399;--down:#f87171;color-scheme:dark}}
@@ -145,6 +153,9 @@ body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-s
 .hero-c .label{color:var(--muted)}
 .hero-c .big{color:var(--up)}
 
+/* Import tile file input, and destructive button */
+.fileinp{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.btn.destructive{background:var(--down);border-color:var(--down);color:#fff}
 /* iOS-style refinements */
 :root{--bg:#f2f2f7;--surface:#ffffff;--field:#e9e9ef;--line:#d8d8de;--text:#000000;--muted:#8e8e93;--accent:#0a84ff;--up:#34c759;--down:#ff3b30;--glass:rgba(249,249,251,.82)}
 html[data-theme="light"]{--bg:#f2f2f7;--surface:#ffffff;--field:#e9e9ef;--line:#d8d8de;--text:#000000;--muted:#8e8e93;--accent:#0a84ff;--up:#34c759;--down:#ff3b30;--glass:rgba(249,249,251,.82);color-scheme:light}
@@ -213,7 +224,6 @@ html[data-theme="light"] .seg button[aria-pressed="true"]{background:#e5e5ea;col
   </nav>
 
   <div class="sheet-wrap" id="editor"><div class="sheet" id="editor-body"></div></div>
-  <input type="file" id="import-file" accept=".json,application/json" style="display:none">
 </div>
 
 <script>
@@ -380,6 +390,68 @@ function yearRange(){
   return `${y0} – ${new Date().getFullYear()}`;
 }
 
+function openCustomSheet(html){
+  editing = { kind: 'custom' };
+  document.getElementById('editor-body').innerHTML = html;
+  document.getElementById('editor').classList.add('open');
+}
+function openConfirm(title, text, label, act, danger){
+  openCustomSheet(`<h2>${esc(title)}</h2><p class="muted" style="margin:0 0 16px">${esc(text)}</p>
+    <button class="btn ${danger ? 'destructive' : 'primary'}" data-act="${act}">${esc(label)}</button>
+    <button class="btn ghost" data-act="cancel">Cancel</button>`);
+}
+function openExportSheet(){
+  const json = JSON.stringify({ app: 'experience-calculator', version: 1, exportedAt: new Date().toISOString(), companies: cos }, null, 2);
+  backupText = json;
+  openCustomSheet(`<h2>Export backup</h2>
+    <p class="muted" style="margin:0 0 12px">Save this as a file, or copy the text and keep it in Notes.</p>
+    <textarea id="exp-text" readonly onclick="this.select()" style="width:100%;height:150px;background:var(--bg);color:var(--text);border:1px solid var(--line);border-radius:12px;padding:10px;font:12px ui-monospace,Menlo,monospace">${esc(json)}</textarea>
+    <div class="err" id="ed-msg"></div>
+    <button class="btn primary" data-act="save-file">Save as file</button>
+    <button class="btn ghost" data-act="copy-text">Copy text</button>
+    <button class="btn ghost" data-act="cancel">Close</button>`);
+}
+function openImportSheet(){
+  openCustomSheet(`<h2>Restore backup</h2>
+    <p class="muted" style="margin:0 0 16px">${esc(importDraft.summary)} This replaces the companies on this device.</p>
+    <button class="btn destructive" data-act="restore">Restore backup</button>
+    <button class="btn ghost" data-act="cancel">Cancel</button>`);
+}
+function openMessageSheet(title, text){
+  openCustomSheet(`<h2>${esc(title)}</h2><p class="muted" style="margin:0 0 16px">${esc(text)}</p>
+    <button class="btn ghost" data-act="cancel">Close</button>`);
+}
+async function saveBackupFile(){
+  const json = backupText || JSON.stringify({ app: 'experience-calculator', version: 1, exportedAt: new Date().toISOString(), companies: cos }, null, 2);
+  const filename = 'experience-backup-' + new Date().toISOString().slice(0, 10) + '.json';
+  let saved = false, why = '';
+  try{
+    const dl = await window.claude.use('downloads');
+    if(dl){ await dl.save({ filename, data: json }); saved = true; }
+  }catch(e){
+    if(e && e.code === 'declined') why = 'Saving was cancelled.';
+  }
+  if(!saved && !why){
+    try{
+      const url = URL.createObjectURL(new Blob([json], { type: 'application/json' }));
+      const a = document.createElement('a');
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      saved = true;
+    }catch(e){}
+  }
+  edMsg(saved ? 'Backup saved.' : (why || 'Could not save a file here. Use Copy text instead.'));
+}
+async function copyBackupText(){
+  const ta = document.getElementById('exp-text');
+  if(!ta) return;
+  ta.select();
+  let ok = false;
+  try{ await navigator.clipboard.writeText(ta.value); ok = true; }
+  catch(e){ try{ ok = document.execCommand('copy'); }catch(e2){} }
+  edMsg(ok ? 'Copied to clipboard.' : 'Select the text and copy it manually.');
+}
+
 function historyView(){
   const list = sortedDesc();
   if(!list.length){
@@ -448,7 +520,7 @@ function settingsView(){
   };
   const tile = (act, key, title, sub, cls = '') =>
     `<button class="tile2 ${cls}" data-act="${act}"><div class="ibox"><svg viewBox="0 0 24 24">${ICO[key]}</svg></div><div><b>${title}</b><span class="tsub">${sub}</span></div></button>`;
-  const tiles = `<div class="tiles2">${tile('export', 'up', 'Export', 'Download JSON')}${tile('pick-file', 'down', 'Import', 'Restore JSON')}${tile('sample', 'layers', sampleArmed ? 'Tap again' : 'Sample Data', 'Load demo data')}${tile('reset', 'trash', resetArmed ? 'Tap again' : 'Reset All', 'Clear everything', 'red')}</div>`;
+  const tiles = `<div class="tiles2">${tile('export', 'up', 'Export', 'Download JSON')}<label class="tile2" style="position:relative"><div class="ibox"><svg viewBox="0 0 24 24"><path d="M12 4v12M7 11l5 5 5-5M4 20h16"/></svg></div><div><b>Import</b><span class="tsub">Restore JSON</span></div><input type="file" id="import-file" accept=".json,application/json" class="fileinp"></label>${tile('sample', 'layers', 'Sample Data', 'Load demo data')}${tile('reset', 'trash', 'Reset All', 'Clear everything', 'red')}</div>`;
   const draft = importDraft
     ? `<div class="card"><div class="sub" style="margin-bottom:10px">${esc(importDraft.summary)}</div><button class="btn primary" data-act="restore">${restoreArmed ? 'Tap again to replace my timeline' : 'Restore this backup'}</button></div>` : '';
   const out = backupText
@@ -462,7 +534,6 @@ function settingsView(){
     <div class="card" style="padding:12px">${seg('theme', [['light','Light'],['dark','Dark'],['system','System']])}${seg('size', [['s','Small'],['m','Medium'],['l','Large']])}</div>
     <div class="group-h"><b>Data tools</b></div>
     ${tiles}
-    ${draft}${out}${msg}
     <p class="foot">Data is stored on this device only.</p>`;
 }
 
@@ -570,15 +641,10 @@ async function exportBackup(){
 
 function restoreBackup(){
   if(!importDraft) return;
-  if(!restoreArmed){
-    restoreArmed = true; render();
-    setTimeout(() => { restoreArmed = false; if(tab === 'settings') render(); }, 3000);
-    return;
-  }
   cos = importDraft.list;
-  importDraft = null; restoreArmed = false;
+  importDraft = null;
   backupMsg = 'Backup restored.';
-  render();
+  closeEditor();
 }
 
 document.addEventListener('change', e => {
@@ -611,6 +677,7 @@ document.addEventListener('change', e => {
       backupMsg = 'That file is not a valid backup.';
     }
     restoreArmed = false;
+    if(importDraft) openImportSheet(); else openMessageSheet('Import backup', backupMsg);
     render();
   };
   reader.readAsText(file);
@@ -641,23 +708,14 @@ document.addEventListener('click', e => {
       }
       cos = cos.filter(x => x.id !== editing.id);
       closeEditor(); return;
-    case 'export': exportBackup(); return;
-    case 'pick-file': document.getElementById('import-file').click(); return;
+    case 'export': openExportSheet(); return;
+    case 'save-file': saveBackupFile(); return;
+    case 'copy-text': copyBackupText(); return;
     case 'restore': restoreBackup(); return;
-    case 'sample':
-      if(!sampleArmed){
-        sampleArmed = true; render();
-        setTimeout(() => { sampleArmed = false; if(tab === 'settings') render(); }, 3000);
-        return;
-      }
-      sampleArmed = false; cos = SAMPLE.map(c => ({ ...c })); render(); return;
-    case 'reset':
-      if(!resetArmed){
-        resetArmed = true; render();
-        setTimeout(() => { resetArmed = false; if(tab === 'settings') render(); }, 3000);
-        return;
-      }
-      resetArmed = false; cos = []; render(); return;
+    case 'sample': openConfirm('Load sample data?', 'This replaces the companies on this device with the sample timeline.', 'Load sample data', 'sample-confirm', false); return;
+    case 'sample-confirm': cos = SAMPLE.map(c => ({ ...c })); backupMsg = 'Sample data loaded.'; closeEditor(); return;
+    case 'reset': openConfirm('Delete everything?', 'All companies on this device will be removed. This cannot be undone.', 'Delete everything', 'reset-confirm', true); return;
+    case 'reset-confirm': cos = []; backupMsg = 'All data cleared.'; closeEditor(); return;
   }
 });
 
